@@ -1,16 +1,18 @@
-## Hi there 👋
+# 🔐 Security Learning Journey
 
-<!--
-**Manu2xss/Manu2xss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Master student in Applied Computer Science — Cybersecurity & Networks | Worms 🇩🇪
 
-Here are some ideas to get you started:
+## 🎯 Current goals
+- [ ] Complete Google Cybersecurity Certificate
+- [ ] Prepare CompTIA Security+ (SY0-701)
+- [ ] Finish TryHackMe SOC Level 1
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tools I'm learning
+Wireshark · Splunk · Nmap · Linux CLI · pfSense
+
+## 📚 Resources I use
+Professor Messer · TryHackMe · HackTheBox Academy · Cybrary
+
+## 🔗 Find me
+- LinkedIn : 
+- TryHackMe : 
